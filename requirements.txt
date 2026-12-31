@@ -1,0 +1,4 @@
+streamlit>=1.69.0
+requests
+python-chess
+zstandard>=0.22

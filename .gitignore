@@ -1,0 +1,22 @@
+# Python environments and generated files
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+
+# Local app settings and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Personal games, account preferences, and generated reviews
+data/account.json
+data/chessmentor.db
+data/chessmentor.db-*
+data/review_packets/
+data/review_responses/
+
+# Operating system files
+.DS_Store
+Thumbs.db
